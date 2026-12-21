@@ -4,7 +4,7 @@ import { useTheme } from "styled-components/native";
 import { Container } from "./styles";
 
 type Props = TextInputProps & {
-  inputRef?: React.RefObject<TextInput>;
+  inputRef?: React.RefObject<React.ComponentRef<typeof TextInput> | null>;
 };
 
 export function Input({ inputRef, ...rest }: Props) {

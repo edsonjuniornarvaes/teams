@@ -1,4 +1,4 @@
-import { useState, useEffect, useRef } from "react";
+import React, { useState, useEffect, useRef } from "react";
 import { FlatList, Alert, TextInput, Keyboard } from "react-native";
 import { useRoute, useNavigation } from "@react-navigation/native";
 
@@ -37,7 +37,7 @@ export function Players() {
 
   const { group } = route.params as RouteParams;
 
-  const newPlayerNameInputRef = useRef<TextInput>(null);
+  const newPlayerNameInputRef = useRef<React.ComponentRef<typeof TextInput>>(null);
 
   async function handleAddPlayer() {
     if (newPlayerName.trim().length === 0) {
